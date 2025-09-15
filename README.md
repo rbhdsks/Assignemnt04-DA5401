@@ -18,7 +18,7 @@ The project is divided into the following key parts:
 
 * **Part B: Gaussian Mixture Model for Synthetic Sampling**
     * A GMM is implemented to model the distribution of the minority (fraudulent) class. The optimal number of components for the GMM is determined using the Akaike Information Criterion (AIC) and Bayesian Information Criterion (BIC), as shown in the plot below.
-    * ![AIC and BIC scores for GMM component selection](image_0a5d87.jpg)
+    
     * Synthetic fraudulent samples are generated from the fitted GMM to oversample the minority class.
     * Clustering-based undersampling is then applied to the majority class to create a balanced training dataset.
 
