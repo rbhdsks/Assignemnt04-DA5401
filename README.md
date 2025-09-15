@@ -44,7 +44,7 @@ This project requires Python and the following libraries:
 
 1.  Clone the repo
     ```sh
-    git clone [https://github.com/your_username_/Project-Name.git](https://github.com/your_username_/Project-Name.git)
+    git clone https://github.com/rbhdsks/Assignemnt04-DA5401/
     ```
 2.  Install the required packages. You can do this by running the first cell in the Jupyter Notebook, which contains the following command:
     ```sh
